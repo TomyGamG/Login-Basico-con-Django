@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bienvenido</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            font-size: 36px;
+        }
+        .botones {
+            margin-top: 40px;
+        }
+        .botones a {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            font-size: 18px;
+            background-color: #007BFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        .botones a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>¡Bienvenido!</h1>
+    <p>¿Qué deseas hacer?</p>
+    <div class="botones">
+        <a href="{% url 'loggin' %}">Iniciar sesión</a>
+        <a href="{% url 'register' %}">Registrarse</a>
+    </div>
+    <p>Hecho por Golart Tomas</p>
+</body>
+</html>
